@@ -2,8 +2,7 @@
   "last_run_utc": "2026-11-30T14:20:00Z",
   "cursors": {
     "nvd_lastModified": "2026-11-30T14:20:00Z",
-    "github_advisories_updated": null,
-    "github_advisories_note": "unreachable (403, repo-scoped session); not advanced",
+    "github_advisories_updated": "2026-11-30T12:36:42+00:00",
     "osv_modified": {
       "Android": "2026-11-27T16:36:38.671778309Z",
       "Maven": "2026-11-27T09:55:58.78713141Z",
@@ -18,7 +17,9 @@
       "url": "https://support.apple.com/en-us/149715",
       "date": "2026-11-09"
     },
-    "gerrit_merged_after": "2026-11-30T14:20:00Z"
+    "gerrit_merged_after": "2026-11-30T14:20:00Z",
+    "github_advisories_commit": "0b8aacbdd9d3b9b15b54257389a20f4607933033",
+    "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)"
   },
   "aosp": {
     "platform/frameworks/base": {
