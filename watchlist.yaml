@@ -1,0 +1,17 @@
+# Mobile Vulnerability Watch — scope configuration
+aosp_projects:
+  - platform/frameworks/base
+  - platform/frameworks/native
+  - platform/packages/modules/Bluetooth
+  - platform/packages/modules/Permission
+  - platform/packages/providers/MediaProvider
+  - platform/system/core
+  - platform/packages/apps/Settings
+
+priority_sdks: []     # specific SDKs/apps to always highlight (user fills in)
+
+mobile_package_prefixes:
+  maven: [androidx., com.android., com.google.android., com.google.firebase., com.facebook.android., com.squareup.okhttp3, io.reactivex.]
+  npm: [react-native, "@react-native", "@capacitor/", cordova-, expo-]
+
+keywords: [android, ios, iphone, ipad, "mobile app", "android app", "ios app", sdk, webview, "react native", flutter, xamarin]
