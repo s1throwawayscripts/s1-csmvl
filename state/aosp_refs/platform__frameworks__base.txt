@@ -412,6 +412,7 @@ refs/heads/android16-release 99b01a65cc4c104933788b3143285ab6bae65827
 refs/heads/android16-s1-release 99b01a65cc4c104933788b3143285ab6bae65827
 refs/heads/android16-s2-release 99b01a65cc4c104933788b3143285ab6bae65827
 refs/heads/android16-security-release 313cdc24b56082def32c67fdb112c4d3c4a84f16
+refs/heads/android17-qpr2-release 008444ab4b0b846a884dcbe6de97d8d5cd4e7451
 refs/heads/android17-release 94b4c163b7dfe5ce3607f7bb8456f9573f7de57d
 refs/heads/android17-security-release 3433336c6477a3b33a6ccb880cd8b06d99139370
 refs/heads/busytown-mac-infra-release 3626ee92c35e25ac8985e01564030af164a3177b

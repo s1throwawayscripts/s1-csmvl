@@ -411,6 +411,7 @@ refs/heads/android16-release 2827a4a16b0340ecd07c2d5a6c89991799b362bb
 refs/heads/android16-s1-release 2827a4a16b0340ecd07c2d5a6c89991799b362bb
 refs/heads/android16-s2-release 2827a4a16b0340ecd07c2d5a6c89991799b362bb
 refs/heads/android16-security-release ad7b7ae5c62bddaa85b01da891b82262183ddc16
+refs/heads/android17-qpr2-release 593e3052380a5890d9c5fcefcda1e7275f6a2c01
 refs/heads/android17-release ae266dcb706d083868578cfedce381ef44488a07
 refs/heads/android17-security-release fa7101a3dbba7a5d72da7b89c1081a9f1c0acbce
 refs/heads/aosp-emu-30-release 9094ee238458bf1e8a9e8335fd824acc4963d7f4
@@ -645,6 +646,7 @@ refs/heads/studio-1.3-release 9094ee238458bf1e8a9e8335fd824acc4963d7f4
 refs/heads/studio-1.4-release 9094ee238458bf1e8a9e8335fd824acc4963d7f4
 refs/heads/studio-master-dev 9094ee238458bf1e8a9e8335fd824acc4963d7f4
 refs/heads/temp-android16-plus ae266dcb706d083868578cfedce381ef44488a07
+refs/heads/temp-android16-plus2 593e3052380a5890d9c5fcefcda1e7275f6a2c01
 refs/heads/temp-stage-release-aq2 fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103
 refs/heads/tools_r21 7abbbc680d03dd8e50a709f89b78ace6b81154b0
 refs/heads/tools_r22 a3d3e137f473a965fefced9670e3b0c6b5f7f791

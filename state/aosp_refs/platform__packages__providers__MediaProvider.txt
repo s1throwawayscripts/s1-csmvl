@@ -404,6 +404,7 @@ refs/heads/android16-release d3bb9ac8e6daab448635eaa30e85e2e8d8cbad8e
 refs/heads/android16-s1-release d3bb9ac8e6daab448635eaa30e85e2e8d8cbad8e
 refs/heads/android16-s2-release d3bb9ac8e6daab448635eaa30e85e2e8d8cbad8e
 refs/heads/android16-security-release a3e616331ffcdda342ff9432f0a7c89d5f5b5e67
+refs/heads/android17-qpr2-release 09e526d23570781660a430bcde6ddabb11c8eb5f
 refs/heads/android17-release 773ea53100eeb1e97c223826ca59054a58cd74ff
 refs/heads/android17-security-release 83879316d153e2bc28cb2bb9b5cc27bd934e5f6e
 refs/heads/busytown-mac-infra-release 41c46841529be8d6b0de8cbbd121739484513689
@@ -597,6 +598,7 @@ refs/heads/security-oc-release 0831e7a455499eb7cf892e920fcea10774b17c78
 refs/heads/security-pi-release f39c3f11b96c738d338f6d5b4ec872e6d77dedbc
 refs/heads/simpleperf-release 2e5310bdadb35f6ad8cbc6ddfc8a82898fca2924
 refs/heads/temp-android16-plus 773ea53100eeb1e97c223826ca59054a58cd74ff
+refs/heads/temp-android16-plus2 09e526d23570781660a430bcde6ddabb11c8eb5f
 refs/heads/tools_r20 086f6926e70b3269af0bdf66dd8501ebf49469f9
 refs/heads/tools_r21 7021e10495b533cf75f032542afa8a2fd703f918
 refs/heads/tools_r22 d140c75378ded5ee1837f94ae9804f6c3a2ac1ee

@@ -11,3 +11,7 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+
+aosp_refs.py also tracks `android<latest>-qpr<N>-release` branches (added 2026-12-02 when android17-qpr2-release appeared).
+When a new release branch appears, triage `+log/android<N>-release..<new-branch>` by commit-message security signals,
+cross-check subjects/Change-Ids against the *-security-release branches, and put the full list in a report appendix.

@@ -251,6 +251,7 @@ refs/heads/android16-release 4b73ee6039271ffbf71ebdc8c109fc98eac8e137
 refs/heads/android16-s1-release 4b73ee6039271ffbf71ebdc8c109fc98eac8e137
 refs/heads/android16-s2-release 4b73ee6039271ffbf71ebdc8c109fc98eac8e137
 refs/heads/android16-security-release adbd2ce01571f5ea435b6d12a0017b0562a51655
+refs/heads/android17-qpr2-release 7b79fed755a8431b61c86e899833e188a9999aba
 refs/heads/android17-release c77db469de80f86660bc053bec4dee0c5d4b947c
 refs/heads/android17-security-release f8d5c2889871aea741c5c265b90d215136374896
 refs/heads/aosp-master-temp-bt-migration a7b1ef55f8de25af82b14ce22b04de0b9d020db7
@@ -287,6 +288,7 @@ refs/heads/master 745ee92b87ed62b5a8a1bac47d5df8cad623bf59
 refs/heads/sdk-release 5821db3d8c9e1a7349fc718b754d852b093f4887
 refs/heads/simpleperf-release 50ef594d5fc77bf7abb6019fc6d419f42cb3e564
 refs/heads/temp-android16-plus c77db469de80f86660bc053bec4dee0c5d4b947c
+refs/heads/temp-android16-plus2 7b79fed755a8431b61c86e899833e188a9999aba
 refs/tags/aml_adb_331011040 90c0330d51407653517521bbf0b01850e4dc54c5
 refs/tags/aml_adb_331011050 72bfe68df80ce4fe51244374f4055b50a57d854f
 refs/tags/aml_adb_331113120 cfbe7352ba2c5fd93469dfe0fbce1cafbec011e2
