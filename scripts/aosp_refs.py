@@ -24,6 +24,9 @@ for p in projects:
         tracked = [h for h in heads if h == "refs/heads/android-latest-release"
                    or re.fullmatch(r"refs/heads/android(\d+)-security-release", h) and rel(h) >= maxv - 3
                    or h == f"refs/heads/android{maxv}-release"]
+        qpr = sorted((h for h in heads if re.fullmatch(rf"refs/heads/android{maxv}-qpr(\d+)-release", h)),
+                     key=lambda h: int(re.search(r"qpr(\d+)", h).group(1)))
+        if qpr: tracked.append(qpr[-1])  # newest quarterly platform release for the latest version
         r["tracked"] = {h: refs[h] for h in sorted(tracked)}
         f = os.path.join(root, "state", "aosp_refs", p.replace("/", "__") + ".txt")
         prev = {}
