@@ -183,7 +183,7 @@ refs/heads/android14-mainline-sdkext-release 52865ec266835a42da366de6948d1906d5a
 refs/heads/android14-mainline-tethering-release 7eee9c5bd012bf496319e17888c25bc986f1cc80
 refs/heads/android14-mainline-uwb-release 1a05520f580178cef63b19a2b9e59cfd038f639c
 refs/heads/android14-mainline-wifi-release 755ebae14938dd0b58f722f6ee54312ae95cc128
-refs/heads/android14-platform-release 73a0edd9eb06072bc2b955f8774f1cba939cab87
+refs/heads/android14-platform-release cf76169526b82cc7763feb9739662fd025ff7b76
 refs/heads/android14-platform-s1-release 23a6a369c15b1f36b5b23c508f013d1d615355f9
 refs/heads/android14-prebuilt-test 1b2e7310b2572f4bf8f3a77ed3e4b16ca55b71e1
 refs/heads/android14-qpr1-automotiveos-release 4626353a09b5cf1047813162693d57962b90a9e9
@@ -223,7 +223,7 @@ refs/heads/android14-tests-release bff186533594bdbc5d4aad34709bc90dd19dfed3
 refs/heads/android15-automotiveos-dev 3e095b371970abaaacb185aeab787303333dddf4
 refs/heads/android15-automotiveos-release 749adacd20dcf1cef8498f7fdf346dd6967e9210
 refs/heads/android15-d4-release 12978caeaee81f12e89b05bfebdef20e8c1f575c
-refs/heads/android15-platform-release 5db7a9b08cedb05fb13f8e50718dc6beda042081
+refs/heads/android15-platform-release 01ef2b592d05ffa47e9d1a142af3d22de4553568
 refs/heads/android15-prebuilt-test 888558ec2d589a8193886140d9dd17b19b54b5b6
 refs/heads/android15-qpr1-release 6b03a6030590895bf12f92315ad5add54a644431
 refs/heads/android15-qpr1-s3-release 29eee4be379861cd81a296cddda26698997d3e78
@@ -251,6 +251,7 @@ refs/heads/android16-release 4b73ee6039271ffbf71ebdc8c109fc98eac8e137
 refs/heads/android16-s1-release 4b73ee6039271ffbf71ebdc8c109fc98eac8e137
 refs/heads/android16-s2-release 4b73ee6039271ffbf71ebdc8c109fc98eac8e137
 refs/heads/android16-security-release adbd2ce01571f5ea435b6d12a0017b0562a51655
+refs/heads/android17-qpr2-release 7b79fed755a8431b61c86e899833e188a9999aba
 refs/heads/android17-release c77db469de80f86660bc053bec4dee0c5d4b947c
 refs/heads/android17-security-release f8d5c2889871aea741c5c265b90d215136374896
 refs/heads/aosp-master-temp-bt-migration a7b1ef55f8de25af82b14ce22b04de0b9d020db7
@@ -287,6 +288,7 @@ refs/heads/master 745ee92b87ed62b5a8a1bac47d5df8cad623bf59
 refs/heads/sdk-release 5821db3d8c9e1a7349fc718b754d852b093f4887
 refs/heads/simpleperf-release 50ef594d5fc77bf7abb6019fc6d419f42cb3e564
 refs/heads/temp-android16-plus c77db469de80f86660bc053bec4dee0c5d4b947c
+refs/heads/temp-android16-plus2 7b79fed755a8431b61c86e899833e188a9999aba
 refs/tags/aml_adb_331011040 90c0330d51407653517521bbf0b01850e4dc54c5
 refs/tags/aml_adb_331011050 72bfe68df80ce4fe51244374f4055b50a57d854f
 refs/tags/aml_adb_331113120 cfbe7352ba2c5fd93469dfe0fbce1cafbec011e2
@@ -981,6 +983,7 @@ refs/tags/android-16.0.0_r2 e26884190694e0aa81d4fd882de4ec86f7ba9906
 refs/tags/android-16.0.0_r3 d0a27f572b0208f6ace66263d270dfba557b4f8b
 refs/tags/android-16.0.0_r4 47bc1e1ce4eade22b0d9dabdf7e70f6ed4eafb40
 refs/tags/android-17.0.0_r1 29b0cd5c7f25206eb0ad43078aebef38da67e3e8
+refs/tags/android-17.0.0_r2 26603a4d668848e1720421124771c7858439c581
 refs/tags/android-automotiveos-14.0.0_lts2 81164eb4074507625c28377a1e6c24660dd4850f
 refs/tags/android-automotiveos-14.0.0_lts3 8b9d7216e48d4cedeff2a3dc67bca8ae8c6ab060
 refs/tags/android-automotiveos-14.0.0_lts4 2472e89e719f7ec0166ff7be7c6f4f7828adeeef
@@ -1095,6 +1098,8 @@ refs/tags/android-platform-14.0.0_r3 6a40394982fdb810d720aeab8861bbd53fa91eee
 refs/tags/android-platform-14.0.0_r30 475d5a141c80223c666e698eb37ddf8298a890ad
 refs/tags/android-platform-14.0.0_r31 75beb3a56f2637f44ffb42676bf6458ccf8067b8
 refs/tags/android-platform-14.0.0_r32 579d6df861980909b34c5da583630a56222534f7
+refs/tags/android-platform-14.0.0_r33 d2a6e5266d963fed2a39b18835c6f03f957d46cd
+refs/tags/android-platform-14.0.0_r34 2378ca90bf545053882b184717cec5f7272cbbfb
 refs/tags/android-platform-14.0.0_r4 673d7deeb97860bec5d08d863c1bbc70f87178da
 refs/tags/android-platform-14.0.0_r5 df904d9c48c838dc639ef7217e428a3875ab047c
 refs/tags/android-platform-14.0.0_r6 e11361da4ddea3cb1e65ef39a69c961b04903834
@@ -1115,6 +1120,8 @@ refs/tags/android-platform-15.0.0_r19 84d292a2a91cfee043fe6f5086463dfa27fb9134
 refs/tags/android-platform-15.0.0_r2 12e2d6cb97f38a61e76b17db9df33a705faec364
 refs/tags/android-platform-15.0.0_r20 abf78df888ae64296bc2b3485f4996f4e4dd6807
 refs/tags/android-platform-15.0.0_r21 3720a263a3fb978474ce4d79ac61c28339e3568f
+refs/tags/android-platform-15.0.0_r22 39cc2ec3ea80236c49ef4e6b72be18b2aac1131f
+refs/tags/android-platform-15.0.0_r23 807cc883fd9e30e80882b2f17b13fa6512445c70
 refs/tags/android-platform-15.0.0_r3 2c107a09f925ee538ae0ef4b2d1f5a407fca01cb
 refs/tags/android-platform-15.0.0_r4 b8caa9a44c3f97f8acf1f4fb8b3f5a7021ef3687
 refs/tags/android-platform-15.0.0_r5 c43dfba85cdc67d74d01ec95ddff6efbf4ade2ab
@@ -1180,6 +1187,7 @@ refs/tags/android-security-14.0.0_r29 d88376580137e4f8c5f58045a8f5c9b7df366e76
 refs/tags/android-security-14.0.0_r3 e9aa90c0c13da236fdeae9b8a2b5a9ffef6d916f
 refs/tags/android-security-14.0.0_r30 faaa103beb2aa23b022dfaa2e227bbee5614e9d1
 refs/tags/android-security-14.0.0_r31 ebca2e9fb614dc953ca0b9183b8416716ab38a3d
+refs/tags/android-security-14.0.0_r32 b42dfc9f7f5c531d3eeab2352e81666a182082e5
 refs/tags/android-security-14.0.0_r4 39bb8a6dc83bdb6f0e83211005170ccf750e1954
 refs/tags/android-security-14.0.0_r5 e4c8edf49a09f585a087283d46e815cbfb1bfa40
 refs/tags/android-security-14.0.0_r6 f6c8a8af517f8c69ba9a962d922c280b503e42e7
@@ -1198,6 +1206,7 @@ refs/tags/android-security-15.0.0_r17 f3e0f9492b917cdab5e7909f7c284b81aec32c59
 refs/tags/android-security-15.0.0_r18 39ef1c1adbafbe95d3a70e63b1bf03cd2a14770f
 refs/tags/android-security-15.0.0_r19 0d434f80afa7e08ae7f0fdcc32e819dac69bd0d0
 refs/tags/android-security-15.0.0_r2 b090fe8e3752342d7ea5e72a94e319de9a5adc8b
+refs/tags/android-security-15.0.0_r20 65f58da1811956c98073eed786294bc166924e0f
 refs/tags/android-security-15.0.0_r3 5c508ffe626bd5d924e32d1a25633caccdfcf0d3
 refs/tags/android-security-15.0.0_r4 f02f0e1411340d0bafe3ec7169dfba7fe33c94c9
 refs/tags/android-security-15.0.0_r5 be46ac8310eb74f46d4ec1d49d4649baf2fb876b
@@ -1207,6 +1216,7 @@ refs/tags/android-security-15.0.0_r8 6215d1e7c91189b8793e3a4a16c532e096bdfd78
 refs/tags/android-security-15.0.0_r9 9f39083f9e3f68bbf17fba82a44f2922c9b0da29
 refs/tags/android-security-16.0.0_r1 2a8377ca585ba94de43f1437ff62c76823b76166
 refs/tags/android-security-16.0.0_r10 8a8ede56c78b4acfad9b5389e389e555876161ff
+refs/tags/android-security-16.0.0_r11 4b5e3eb24d44f2206c5ae80e867d81bf616fbbf8
 refs/tags/android-security-16.0.0_r2 8b0ba168a55f76c5c1a76313e5286bc47310789b
 refs/tags/android-security-16.0.0_r3 14ab7739371b91e185f67aa68fe3997132636534
 refs/tags/android-security-16.0.0_r4 b8825cbf44838c68d747c329844c4389cc6b4405
@@ -1218,6 +1228,7 @@ refs/tags/android-security-16.0.0_r9 ebdc051d673d322d6e7823041a002f52504ae2a2
 refs/tags/android-security-17.0.0_r1 49bee5a31418099dab30fc8b9f9ce693e8a70a54
 refs/tags/android-security-17.0.0_r2 dd4668b64a0efb6f19341d25ee4d24a155261e50
 refs/tags/android-security-17.0.0_r3 73b27a1a5fbde4470c73b08af9705f7d0c82f704
+refs/tags/android-security-17.0.0_r4 9b28913ccad2923ca6fade086fb18645f6e30d69
 refs/tags/android-u-beta-1-gpl be6a8434177ef638c4ac4b991d1a984121fc4d87
 refs/tags/android-vts-13.0_r1 0398afcdadef2fe823f4cc73b6168ca829a589db
 refs/tags/android-vts-13.0_r10 a909702f29d9796085dc32a7347fd912b7524cfc
