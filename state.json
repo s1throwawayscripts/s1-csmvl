@@ -1,14 +1,14 @@
 {
-  "last_run_utc": "2026-12-01T17:50:00Z",
+  "last_run_utc": "2026-12-01T22:50:00Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-01T17:50:00Z",
-    "github_advisories_updated": "2026-12-01T17:43:47+00:00",
+    "nvd_lastModified": "2026-12-01T22:50:00Z",
+    "github_advisories_updated": "2026-12-01T21:50:29+00:00",
     "osv_modified": {
       "Android": "2026-12-01T16:13:09.147985228Z",
       "Maven": "2026-12-01T17:45:07.501432724Z",
-      "npm": "2026-12-01T16:32:19.611546647Z",
-      "Pub": "2026-11-23T14:20:00Z",
-      "SwiftURL": "2026-11-23T14:20:00Z"
+      "npm": "2026-12-01T22:30:04.720304867Z",
+      "Pub": "2026-12-01T22:50:00Z",
+      "SwiftURL": "2026-12-01T22:50:00Z"
     },
     "kev_catalogVersion": "2026.11.30",
     "android_bulletin_month": "2026-11",
@@ -17,30 +17,30 @@
       "url": "https://support.apple.com/en-us/149715",
       "date": "2026-11-09"
     },
-    "gerrit_merged_after": "2026-12-01T17:50:00Z",
-    "github_advisories_commit": "0b239f3039267264fcd650bd0ed31e5827d24c91",
+    "gerrit_merged_after": "2026-12-01T22:50:00Z",
+    "github_advisories_commit": "7170167347b6a736deae719eb8a2c22ce2742655",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)"
   },
   "aosp": {
     "platform/frameworks/base": {
       "tracked": {
-        "refs/heads/android14-security-release": "f038f377decf302dec47e38d4d9f134918bd27fa",
-        "refs/heads/android15-security-release": "5571c61f9fd614ae7a2775c583d3d57f2c4b8984",
-        "refs/heads/android16-security-release": "313cdc24b56082def32c67fdb112c4d3c4a84f16",
+        "refs/heads/android14-security-release": "445a555a6ecd4e4ab54e12cdfd090be62fbde802",
+        "refs/heads/android15-security-release": "f2866438192206ffaca291c04f678c3447cf7b19",
+        "refs/heads/android16-security-release": "816caea6caff8c5383bd3d3b868623bbc53f02f2",
         "refs/heads/android17-qpr2-release": "008444ab4b0b846a884dcbe6de97d8d5cd4e7451",
         "refs/heads/android17-release": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
-        "refs/heads/android17-security-release": "3433336c6477a3b33a6ccb880cd8b06d99139370"
+        "refs/heads/android17-security-release": "e76635fd8ff489fc03e7412398fa5a43cb1371ae"
       },
       "refs_snapshot": "state/aosp_refs/platform__frameworks__base.txt"
     },
     "platform/frameworks/native": {
       "tracked": {
-        "refs/heads/android14-security-release": "ea78050b68709788344231ab76496cc82ffa6715",
-        "refs/heads/android15-security-release": "338c37b6a4f1e5fe4b93d5897e0e4d9f8e3c07a6",
-        "refs/heads/android16-security-release": "ad7b7ae5c62bddaa85b01da891b82262183ddc16",
+        "refs/heads/android14-security-release": "7ee4e906066e39bb37ba65c571564bad0bf0f3e9",
+        "refs/heads/android15-security-release": "358348e6120d5b530dcefabb40ac880f85ad837e",
+        "refs/heads/android16-security-release": "c4cf588fcf313a8f844c618934de72d5af82f2b8",
         "refs/heads/android17-qpr2-release": "593e3052380a5890d9c5fcefcda1e7275f6a2c01",
         "refs/heads/android17-release": "ae266dcb706d083868578cfedce381ef44488a07",
-        "refs/heads/android17-security-release": "fa7101a3dbba7a5d72da7b89c1081a9f1c0acbce"
+        "refs/heads/android17-security-release": "62616f95a24bc43da94550e49c29d41a837189c4"
       },
       "refs_snapshot": "state/aosp_refs/platform__frameworks__native.txt"
     },
@@ -69,11 +69,11 @@
     "platform/packages/providers/MediaProvider": {
       "tracked": {
         "refs/heads/android14-security-release": "f6ddae67022b5ed59d4407017d6b06f2fbb50afb",
-        "refs/heads/android15-security-release": "c4bfbce8287e26b05f648b0d60d4598028cde62b",
-        "refs/heads/android16-security-release": "a3e616331ffcdda342ff9432f0a7c89d5f5b5e67",
+        "refs/heads/android15-security-release": "054a82531e030d2c098de6ce5fdb1a5a9813a590",
+        "refs/heads/android16-security-release": "5363c8ace7391509a52b934367b2debfa4ba712e",
         "refs/heads/android17-qpr2-release": "09e526d23570781660a430bcde6ddabb11c8eb5f",
         "refs/heads/android17-release": "773ea53100eeb1e97c223826ca59054a58cd74ff",
-        "refs/heads/android17-security-release": "83879316d153e2bc28cb2bb9b5cc27bd934e5f6e"
+        "refs/heads/android17-security-release": "d888b6d694fe22cc31ef7462d14bf89c5b56fc5e"
       },
       "refs_snapshot": "state/aosp_refs/platform__packages__providers__MediaProvider.txt"
     },
@@ -133,7 +133,6 @@
     "CVE-2026-128979": "2026-11-30",
     "CVE-2026-130020": "2026-11-30",
     "CVE-2026-130037": "2026-12-01",
-    "CVE-2026-130398": "2026-12-01",
     "CVE-2026-130399": "2026-12-01",
     "CVE-2026-130400": "2026-12-01",
     "CVE-2026-130463": "2026-11-30",
@@ -159,15 +158,14 @@
     "CVE-2026-21173": "2026-11-30",
     "CVE-2026-21174": "2026-11-30",
     "CVE-2026-23871": "2026-11-30",
-    "CVE-2026-24285": "2026-11-30",
-    "CVE-2026-25180": "2026-11-30",
+    "CVE-2026-24285": "2026-12-01",
+    "CVE-2026-25180": "2026-12-01",
     "CVE-2026-26133": "2026-12-01",
     "CVE-2026-35429": "2026-12-01",
     "CVE-2026-42891": "2026-12-01",
     "CVE-2026-44908": "2026-11-30",
     "CVE-2026-49187": "2026-11-30",
     "CVE-2026-49963": "2026-11-30",
-    "CVE-2026-58852": "2026-12-01",
     "CVE-2026-64890": "2026-11-30",
     "CVE-2026-71974": "2026-11-30",
     "CVE-2026-81417": "2026-11-30",
@@ -181,7 +179,22 @@
     "GHSA-h3wp-2gww-26c4": "2026-11-30",
     "GHSA-mqwm-5m85-gmcv": "2026-11-30",
     "GHSA-w78c-w6vf-rw82": "2026-11-30",
-    "GHSA-xxph-c9ww-hj94": "2026-12-01"
+    "GHSA-xxph-c9ww-hj94": "2026-12-01",
+    "CVE-2026-130398": "2026-12-01",
+    "CVE-2026-58852": "2026-12-01"
   },
-  "seen_retention_days": 90
+  "seen_retention_days": 90,
+  "aosp_pending_bulletin_match": {
+    "note": "Dec 2026 security-branch fixes awaiting bulletin CVE match",
+    "bugs": {
+      "514736436": "native InputDispatcher touch occlusion",
+      "514735540": "PhotoPicker IWindow leak",
+      "517378821": "SystemUI SLD face auth",
+      "517378591": "MediaProvider OEM metadata",
+      "514860871": "RollbackManager confused deputy",
+      "514769237": "rollbackLifetime overflow",
+      "514860635": "rollbackLifetime overflow",
+      "527036926": "static shared lib declaring pkg"
+    }
+  }
 }
