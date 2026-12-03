@@ -1,44 +1,46 @@
 {
-  "last_run_utc": "2026-11-30T14:20:00Z",
+  "last_run_utc": "2026-12-03T13:52:00Z",
   "cursors": {
-    "nvd_lastModified": "2026-11-30T14:20:00Z",
-    "github_advisories_updated": "2026-11-30T12:36:42+00:00",
+    "nvd_lastModified": "2026-12-03T13:52:00Z",
+    "github_advisories_updated": "2026-12-03T12:35:21+00:00",
     "osv_modified": {
-      "Android": "2026-11-27T16:36:38.671778309Z",
-      "Maven": "2026-11-27T09:55:58.78713141Z",
-      "npm": "2026-11-30T11:30:04.533611606Z",
+      "Android": "2026-12-02T17:17:59.365349219Z",
+      "Maven": "2026-12-02T16:30:04.144723922Z",
+      "npm": "2026-12-03T13:30:08.068687748Z",
       "Pub": "2026-11-23T14:20:00Z",
-      "SwiftURL": "2026-11-23T14:20:00Z"
+      "SwiftURL": "2026-12-02T22:15:03.908949225Z"
     },
-    "kev_catalogVersion": "2026.11.27",
+    "kev_catalogVersion": "2026.11.30",
     "android_bulletin_month": "2026-11",
     "apple_last_seen_release": {
       "title": "iOS 27.2.1 and iPadOS 27.2.1",
       "url": "https://support.apple.com/en-us/149715",
       "date": "2026-11-09"
     },
-    "gerrit_merged_after": "2026-11-30T14:20:00Z",
-    "github_advisories_commit": "0b8aacbdd9d3b9b15b54257389a20f4607933033",
+    "gerrit_merged_after": "2026-12-03T13:52:00Z",
+    "github_advisories_commit": "b655fdc0ba32c0f5d595a3bbaec0c7a70157db13",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)"
   },
   "aosp": {
     "platform/frameworks/base": {
       "tracked": {
-        "refs/heads/android14-security-release": "f038f377decf302dec47e38d4d9f134918bd27fa",
-        "refs/heads/android15-security-release": "5571c61f9fd614ae7a2775c583d3d57f2c4b8984",
-        "refs/heads/android16-security-release": "313cdc24b56082def32c67fdb112c4d3c4a84f16",
+        "refs/heads/android14-security-release": "445a555a6ecd4e4ab54e12cdfd090be62fbde802",
+        "refs/heads/android15-security-release": "f2866438192206ffaca291c04f678c3447cf7b19",
+        "refs/heads/android16-security-release": "816caea6caff8c5383bd3d3b868623bbc53f02f2",
+        "refs/heads/android17-qpr2-release": "008444ab4b0b846a884dcbe6de97d8d5cd4e7451",
         "refs/heads/android17-release": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
-        "refs/heads/android17-security-release": "3433336c6477a3b33a6ccb880cd8b06d99139370"
+        "refs/heads/android17-security-release": "e76635fd8ff489fc03e7412398fa5a43cb1371ae"
       },
       "refs_snapshot": "state/aosp_refs/platform__frameworks__base.txt"
     },
     "platform/frameworks/native": {
       "tracked": {
-        "refs/heads/android14-security-release": "ea78050b68709788344231ab76496cc82ffa6715",
-        "refs/heads/android15-security-release": "338c37b6a4f1e5fe4b93d5897e0e4d9f8e3c07a6",
-        "refs/heads/android16-security-release": "ad7b7ae5c62bddaa85b01da891b82262183ddc16",
+        "refs/heads/android14-security-release": "7ee4e906066e39bb37ba65c571564bad0bf0f3e9",
+        "refs/heads/android15-security-release": "358348e6120d5b530dcefabb40ac880f85ad837e",
+        "refs/heads/android16-security-release": "c4cf588fcf313a8f844c618934de72d5af82f2b8",
+        "refs/heads/android17-qpr2-release": "593e3052380a5890d9c5fcefcda1e7275f6a2c01",
         "refs/heads/android17-release": "ae266dcb706d083868578cfedce381ef44488a07",
-        "refs/heads/android17-security-release": "fa7101a3dbba7a5d72da7b89c1081a9f1c0acbce"
+        "refs/heads/android17-security-release": "62616f95a24bc43da94550e49c29d41a837189c4"
       },
       "refs_snapshot": "state/aosp_refs/platform__frameworks__native.txt"
     },
@@ -47,6 +49,7 @@
         "refs/heads/android14-security-release": "f707d8480b02cd837338365a7b59d7e94bf2af36",
         "refs/heads/android15-security-release": "a0fef952365d213bb4ddca3f02affc64dabfa87c",
         "refs/heads/android16-security-release": "adbd2ce01571f5ea435b6d12a0017b0562a51655",
+        "refs/heads/android17-qpr2-release": "7b79fed755a8431b61c86e899833e188a9999aba",
         "refs/heads/android17-release": "c77db469de80f86660bc053bec4dee0c5d4b947c",
         "refs/heads/android17-security-release": "f8d5c2889871aea741c5c265b90d215136374896"
       },
@@ -57,6 +60,7 @@
         "refs/heads/android14-security-release": "89cc4aebe90919ac89272f01732b2b40cd4d7175",
         "refs/heads/android15-security-release": "b650cb82e1315fcb883d43ced858cb5a687c4cdf",
         "refs/heads/android16-security-release": "31e3e10b1c2dc0c7f2956dffc2e210d1498da3de",
+        "refs/heads/android17-qpr2-release": "9fcbe4397cca9a9c4f70ed61390ccbdbb79e733f",
         "refs/heads/android17-release": "1093eca7407576c72e51b1a88550ee0667a6e5dc",
         "refs/heads/android17-security-release": "c8e18fed604a52e41277a3a7726ef96a9ffab478"
       },
@@ -65,10 +69,11 @@
     "platform/packages/providers/MediaProvider": {
       "tracked": {
         "refs/heads/android14-security-release": "f6ddae67022b5ed59d4407017d6b06f2fbb50afb",
-        "refs/heads/android15-security-release": "c4bfbce8287e26b05f648b0d60d4598028cde62b",
-        "refs/heads/android16-security-release": "a3e616331ffcdda342ff9432f0a7c89d5f5b5e67",
+        "refs/heads/android15-security-release": "054a82531e030d2c098de6ce5fdb1a5a9813a590",
+        "refs/heads/android16-security-release": "5363c8ace7391509a52b934367b2debfa4ba712e",
+        "refs/heads/android17-qpr2-release": "09e526d23570781660a430bcde6ddabb11c8eb5f",
         "refs/heads/android17-release": "773ea53100eeb1e97c223826ca59054a58cd74ff",
-        "refs/heads/android17-security-release": "83879316d153e2bc28cb2bb9b5cc27bd934e5f6e"
+        "refs/heads/android17-security-release": "d888b6d694fe22cc31ef7462d14bf89c5b56fc5e"
       },
       "refs_snapshot": "state/aosp_refs/platform__packages__providers__MediaProvider.txt"
     },
@@ -77,6 +82,7 @@
         "refs/heads/android14-security-release": "4f4ec573833c637896b12694654b40d33d242d99",
         "refs/heads/android15-security-release": "4a032c8eadc6fbded618ecaec3fa567be0b67e8d",
         "refs/heads/android16-security-release": "68be0c2c0006a0740d0b1809abe4717308f90d15",
+        "refs/heads/android17-qpr2-release": "f27a8b52f9bf2b6c185c244ea0d7373df6ecfd8a",
         "refs/heads/android17-release": "545d2487e38192a2ce25040897ced877cf6b4f53",
         "refs/heads/android17-security-release": "2de25eeaec5500f0bfbc5d1ae320ca8c702e39f6"
       },
@@ -87,6 +93,7 @@
         "refs/heads/android14-security-release": "c1a8c7c7d1217fd2f3348821fddad505f2897894",
         "refs/heads/android15-security-release": "3ed1984aeb969c7b5d10b6d027ed523056c1fc77",
         "refs/heads/android16-security-release": "43c4597fe1891e8094da3ef441cee641aca14181",
+        "refs/heads/android17-qpr2-release": "b4105a769c098f3a9e80f4f97487cde1118c9ffd",
         "refs/heads/android17-release": "213829fb67f5e070029e0513a088f31bc8f5c1ed",
         "refs/heads/android17-security-release": "84216a82fba44a9515dc94ffa1f4b525a44fe45b"
       },
@@ -94,9 +101,17 @@
     }
   },
   "seen_ids": {
+    "AOSP-IWindow-leak-f27399fcac01": "2026-12-03",
+    "AOSP-b514860871": "2026-12-03",
+    "AOSP-b517378591": "2026-12-03",
+    "AOSP-b517378821": "2026-12-03",
+    "AOSP-b527036926": "2026-12-03",
+    "AOSP-rollback-clamp-e6f3e352fd4d": "2026-12-03",
+    "AOSP-touch-occlusion-4bfcfae7e733": "2026-12-03",
     "CVE-2023-52356": "2026-11-30",
     "CVE-2026-101947": "2026-11-30",
     "CVE-2026-102430": "2026-11-30",
+    "CVE-2026-102554": "2026-12-03",
     "CVE-2026-102769": "2026-11-30",
     "CVE-2026-103886": "2026-11-30",
     "CVE-2026-105431": "2026-11-30",
@@ -123,12 +138,17 @@
     "CVE-2026-128978": "2026-11-30",
     "CVE-2026-128979": "2026-11-30",
     "CVE-2026-130020": "2026-11-30",
+    "CVE-2026-130037": "2026-12-03",
+    "CVE-2026-130398": "2026-12-03",
+    "CVE-2026-130399": "2026-12-03",
+    "CVE-2026-130400": "2026-12-03",
     "CVE-2026-130463": "2026-11-30",
     "CVE-2026-130627": "2026-11-30",
     "CVE-2026-130629": "2026-11-30",
     "CVE-2026-130913": "2026-11-30",
     "CVE-2026-130922": "2026-11-30",
     "CVE-2026-130928": "2026-11-30",
+    "CVE-2026-131579": "2026-12-03",
     "CVE-2026-132784": "2026-11-30",
     "CVE-2026-133530": "2026-11-30",
     "CVE-2026-133615": "2026-11-30",
@@ -137,11 +157,17 @@
     "CVE-2026-135589": "2026-11-30",
     "CVE-2026-135594": "2026-11-30",
     "CVE-2026-135779": "2026-11-30",
+    "CVE-2026-136043": "2026-12-03",
     "CVE-2026-136409": "2026-11-30",
     "CVE-2026-137568": "2026-11-30",
     "CVE-2026-137685": "2026-11-30",
     "CVE-2026-137738": "2026-11-30",
     "CVE-2026-138378": "2026-11-30",
+    "CVE-2026-142473": "2026-12-03",
+    "CVE-2026-142474": "2026-12-03",
+    "CVE-2026-142549": "2026-12-03",
+    "CVE-2026-142550": "2026-12-03",
+    "CVE-2026-142551": "2026-12-03",
     "CVE-2026-21173": "2026-11-30",
     "CVE-2026-21174": "2026-11-30",
     "CVE-2026-23871": "2026-11-30",
@@ -150,15 +176,26 @@
     "CVE-2026-49963": "2026-11-30",
     "CVE-2026-64890": "2026-11-30",
     "CVE-2026-71974": "2026-11-30",
+    "CVE-2026-75909": "2026-12-03",
     "CVE-2026-81417": "2026-11-30",
+    "CVE-2026-84283": "2026-12-03",
     "CVE-2026-86987": "2026-11-30",
     "CVE-2026-95932": "2026-11-30",
     "CVE-2026-95942": "2026-11-30",
     "CVE-2026-95948": "2026-11-30",
     "CVE-2026-95953": "2026-11-30",
+    "GHSA-4j84-264p-wh5w": "2026-12-03",
+    "GHSA-gxx9-vxm7-hgrq": "2026-12-03",
     "GHSA-h3wp-2gww-26c4": "2026-11-30",
+    "GHSA-hfm2-66rr-3mcf": "2026-12-03",
     "GHSA-mqwm-5m85-gmcv": "2026-11-30",
-    "GHSA-w78c-w6vf-rw82": "2026-11-30"
+    "GHSA-pfgx-7g34-46fm": "2026-12-03",
+    "GHSA-w78c-w6vf-rw82": "2026-11-30",
+    "GHSA-xxph-c9ww-hj94": "2026-12-03",
+    "MAL-2026-20197": "2026-12-03"
   },
-  "seen_retention_days": 90
+  "seen_retention_days": 90,
+  "pending": {
+    "android_bulletin_2026-12": "AOSP security branches advanced 2026-12-03 (Dec patches); bulletin page 404 at run time. Next run: match AOSP Bug IDs 514860871, 527036926, 517378821, 517378591 and the IWindow/touch-occlusion/rollback-clamp commits to Dec 2026 CVEs."
+  }
 }
