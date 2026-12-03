@@ -11,5 +11,5 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 | aosp_log.py STATE_JSON AOSP_REFS_JSON OUT | Commits on tracked AOSP branches whose SHA changed (old..new, with files) | — |
 
-Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
+Not scripted yet: Android bulletin (also probe per-release notes `bulletin/android-<ver>-qpr<N>`; seen list in cursors.android_release_notes_seen), Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
