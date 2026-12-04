@@ -2,7 +2,7 @@
   "last_run_utc": "2026-12-04T13:51:29Z",
   "cursors": {
     "nvd_lastModified": "2026-12-04T13:51:29Z",
-    "github_advisories_updated": "2026-12-04T06:36:30+00:00",
+    "github_advisories_updated": "2026-12-04T12:37:27+00:00",
     "osv_modified": {
       "Android": "2026-12-03T17:32:24.923660771Z",
       "Maven": "2026-12-03T21:55:50.298738337Z",
@@ -18,7 +18,7 @@
       "date": "2026-11-09"
     },
     "gerrit_merged_after": "2026-12-04T13:51:29Z",
-    "github_advisories_commit": "551888396f7c",
+    "github_advisories_commit": "551888396f7c76249573f4635a0db2dec1ce17c6",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_bulletins_seen": [
       "android-17-qpr2"
