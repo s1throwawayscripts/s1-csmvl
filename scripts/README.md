@@ -11,3 +11,9 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+
+Notes (2026-12-04): the bulletin index no longer lists months. Monthly ASB lives at
+`/docs/security/bulletin/YYYY/YYYY-MM-01`. Quarterly release bulletins live at
+`/docs/security/bulletin/android-<N>-qpr<M>` (found via NVD refs), and their IDs are kept in
+cursors.android_release_bulletins_seen. Bug IDs of unmatched AOSP security-branch fixes are kept in
+state.aosp_pending_bug_ids so they can be matched against the next bulletin.
