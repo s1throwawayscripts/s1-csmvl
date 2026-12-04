@@ -1,23 +1,23 @@
 {
-  "last_run_utc": "2026-12-04T17:50:42Z",
+  "last_run_utc": "2026-12-04T22:51:02Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-04T17:50:42Z",
+    "nvd_lastModified": "2026-12-04T22:51:02Z",
     "github_advisories_updated": "2026-12-04T17:19:40+00:00",
     "osv_modified": {
       "Android": "2026-12-04T16:44:25.79312028Z",
       "Maven": "2026-12-03T21:55:50.298738337Z",
-      "npm": "2026-12-04T12:30:18.609585872Z",
+      "npm": "2026-12-04T20:30:08.514516373Z",
       "Pub": "2026-11-23T14:20:00Z",
       "SwiftURL": "2026-12-04T17:15:06.757712345Z"
     },
-    "kev_catalogVersion": "2026.12.03",
+    "kev_catalogVersion": "2026.12.04",
     "android_bulletin_month": "2026-11",
     "apple_last_seen_release": {
       "title": "iOS 27.2.1 and iPadOS 27.2.1",
       "url": "https://support.apple.com/en-us/149715",
       "date": "2026-11-09"
     },
-    "gerrit_merged_after": "2026-12-04T17:50:42Z",
+    "gerrit_merged_after": "2026-12-04T22:51:02Z",
     "github_advisories_commit": "601dd2b0d6370c5f45e4904fcd004de3d2d37502",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_processed": [
