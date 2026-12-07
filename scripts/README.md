@@ -12,5 +12,6 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 aosp_refs.py tracks androidNN-release, the newest androidNN-qprX-release, and the last 4 security-release branches.
 Android "security release notes" for QPR releases (bulletin/android-NN-qprX) are separate from monthly bulletins; seen ones go in cursors.android_release_notes_seen.
 
+If cursors.android_bulletin_pending_aosp_links is set, re-read that bulletin for AOSP links and clear it once they appear.
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.

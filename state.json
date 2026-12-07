@@ -1,28 +1,29 @@
 {
-  "last_run_utc": "2026-12-07T17:51:23Z",
+  "last_run_utc": "2026-12-07T22:50:51Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-07T17:51:23Z",
-    "github_advisories_updated": "2026-12-07T15:38:14+00:00",
+    "nvd_lastModified": "2026-12-07T22:50:51Z",
+    "github_advisories_updated": "2026-12-07T22:47:28+00:00",
     "osv_modified": {
       "Android": "2026-12-07T16:56:13.619844337Z",
       "Maven": "2026-12-05T18:48:25.107944425Z",
-      "npm": "2026-12-07T17:31:27.255884881Z",
+      "npm": "2026-12-07T22:45:04.884205348Z",
       "Pub": "2026-11-23T14:20:00Z",
       "SwiftURL": "2026-12-04T17:15:06.757712345Z"
     },
-    "kev_catalogVersion": "2026.12.04",
-    "android_bulletin_month": "2026-11",
+    "kev_catalogVersion": "2026.12.07",
+    "android_bulletin_month": "2026-12",
     "apple_last_seen_release": {
       "title": "iOS 27.2.1 and iPadOS 27.2.1",
       "url": "https://support.apple.com/en-us/149715",
       "date": "2026-11-09"
     },
-    "gerrit_merged_after": "2026-12-07T17:51:23Z",
-    "github_advisories_commit": "40bec5e0f00c5a787d1ed615e16322571c810f36",
+    "gerrit_merged_after": "2026-12-07T22:50:51Z",
+    "github_advisories_commit": "66bcbb875e41198eb3b5e8b8b6e89d60112c8e76",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_seen": [
       "android-17-qpr2"
-    ]
+    ],
+    "android_bulletin_pending_aosp_links": "2026-12"
   },
   "aosp": {
     "platform/frameworks/base": {
@@ -318,7 +319,28 @@
     "CVE-2026-113968": "2026-12-07",
     "CVE-2026-122979": "2026-12-07",
     "CVE-2026-69901": "2026-12-07",
-    "CVE-2026-89223": "2026-12-07"
+    "CVE-2026-89223": "2026-12-07",
+    "CVE-2026-104156": "2026-12-07",
+    "CVE-2026-19096": "2026-12-07",
+    "CVE-2026-25267": "2026-12-07",
+    "CVE-2026-55260": "2026-12-07",
+    "CVE-2026-55268": "2026-12-07",
+    "CVE-2026-55281": "2026-12-07",
+    "CVE-2026-55284": "2026-12-07",
+    "CVE-2026-58820": "2026-12-07",
+    "CVE-2026-58860": "2026-12-07",
+    "CVE-2026-58872": "2026-12-07",
+    "CVE-2026-59034": "2026-12-07",
+    "CVE-2026-59049": "2026-12-07",
+    "CVE-2026-59050": "2026-12-07",
+    "CVE-2026-59051": "2026-12-07",
+    "CVE-2026-59054": "2026-12-07",
+    "CVE-2026-59055": "2026-12-07",
+    "CVE-2026-59056": "2026-12-07",
+    "CVE-2026-59061": "2026-12-07",
+    "CVE-2026-59062": "2026-12-07",
+    "CVE-2026-59063": "2026-12-07",
+    "CVE-2026-74915": "2026-12-07"
   },
   "seen_retention_days": 90
 }
