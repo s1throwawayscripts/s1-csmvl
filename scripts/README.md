@@ -11,3 +11,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+
+Notes (2026-12-07): besides the monthly ASB, Google publishes per-release "Security Release Notes"
+(e.g. source.android.com/docs/security/bulletin/android-17-qpr2) whose CVEs land in NVD with that URL as
+the only reference. Track seen pages in cursors.android_release_notes_seen. Monthly ASB fixes can land on
+the *-security-release branches (new android-security-* tags) before the bulletin page is published.
