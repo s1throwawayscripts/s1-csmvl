@@ -9,5 +9,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 | aosp_refs.py REPO_ROOT OUT | Gitiles heads/tags snapshot of watchlist AOSP projects → state/aosp_refs/, diff vs previous | aosp.<project>.tracked |
 | mobile_filter.py | Shared mobile relevance filter (package prefixes + text) used by osv_fetch and ghsa_git | — |
 
+aosp_refs.py also tracks android<N>-qpr<M>-release branches (added 2026-12-08).
+Also check Android release notes pages (e.g. bulletin/android-17-qpr2); seen pages go in cursors.android_release_notes_seen.
+
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
