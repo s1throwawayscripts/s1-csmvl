@@ -8,6 +8,8 @@ aosp_projects:
   - platform/system/core
   - platform/packages/apps/Settings
 
+notify_every_run: true   # owner wants a PushNotification after every run, even empty ones (see CLAUDE.md)
+
 priority_sdks: []     # specific SDKs/apps to always highlight (user fills in)
 
 mobile_package_prefixes:
