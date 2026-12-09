@@ -12,4 +12,5 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). Also check
 Android release-note pages (`bulletin/android-<N>-qpr<M>`, cursor `android_release_notes_seen`) and,
-for diffs, `+/<sha>%5E%21/?format=TEXT` (base64).
+for diffs, `+/<sha>%5E%21/?format=TEXT` (base64). Pixel Update Bulletin: `bulletin/pixel/<YYYY>/<YYYY-MM>-01`
+(cursor `pixel_bulletin_month`).
