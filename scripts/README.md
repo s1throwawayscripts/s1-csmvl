@@ -11,3 +11,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+| aosp_log.py STATE_JSON AOSP_REFS_JSON OUT | New commits (old..new) + changed files on tracked AOSP branches whose SHA moved | uses aosp.<project>.tracked (old) vs aosp_refs.py output (new) |
+
+Tips: OSV `Android` ASB-A records carry the AOSP fix-commit links (the bulletin HTML may not). NVD Android CVEs that
+reference `bulletin/android-NN-qprN` come from release notes, not the monthly ASB. state.json `kev_flagged` lists
+already-seen CVEs that were later added to KEV (re-flag once).

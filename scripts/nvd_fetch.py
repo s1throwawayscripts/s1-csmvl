@@ -8,7 +8,7 @@ START, END, OUT = sys.argv[1:4]
 BASE = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 MOBILE_SW = {"android", "iphone_os", "ipados", "ios"}
 KW = re.compile(r"\b(android|ios|iphone|ipad|ipados|mobile app|android app|ios app|webview|react native|react-native|flutter|xamarin|apk|mobile sdk)\b", re.I)
-MOBILE_CTX = re.compile(r"(for (android|ios|iphone|ipad)|(android|ios|iphone|ipad|mobile)\s+(app|application|sdk|client|version)|\bapk\b|webview|react[ -]native|flutter|xamarin|com\.[a-z0-9_]+\.[a-z0-9_.]+ (app|application))", re.I)
+MOBILE_CTX = re.compile(r"(\bfor (android|ios|iphone|ipad)\b|\b(android|ios|iphone|ipad|mobile)\s+(app|application|sdk|client|version)\b|\bapk\b|webview|react[ -]native|flutter|xamarin|com\.[a-z0-9_]+\.[a-z0-9_.]+ (app|application))", re.I)
 
 def windows(s, e):
     s = dt.datetime.fromisoformat(s.replace("Z", "+00:00")); e = dt.datetime.fromisoformat(e.replace("Z", "+00:00"))
