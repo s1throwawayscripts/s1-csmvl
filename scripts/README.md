@@ -8,6 +8,7 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 | osv_fetch.py ECO CURSOR OUT [--new-only] | OSV modified_id.csv delta for Android (use --new-only), Maven, npm, Pub, SwiftURL | cursors.osv_modified[ECO] (set to output newest) |
 | aosp_refs.py REPO_ROOT OUT | Gitiles heads/tags snapshot of watchlist AOSP projects → state/aosp_refs/, diff vs previous | aosp.<project>.tracked |
 | aosp_log.py STATE_JSON AOSP_REFS_OUT OUT | Gitiles +log/<old>..<new> (name-status) for tracked branches whose SHA changed | — (state.json aosp.*.tracked is updated from aosp_refs output) |
+| run_feeds.sh WORKDIR | Runs nvd/ghsa/osv/aosp fetchers in parallel with cursors read from state.json (writes WORKDIR/now) | — |
 | mobile_filter.py | Shared mobile relevance filter (package prefixes + text) used by osv_fetch and ghsa_git | — |
 
 aosp_refs.py tracks androidNN-release, the newest androidNN-qprX-release, and the last 4 security-release branches.

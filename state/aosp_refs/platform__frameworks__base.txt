@@ -113,7 +113,7 @@ refs/heads/android12-d1-s5-release ea8a98f046c81acd5bdb72169a00ce133e4d27c5
 refs/heads/android12-d1-s6-release ea8a98f046c81acd5bdb72169a00ce133e4d27c5
 refs/heads/android12-dev db7132e2fcad5370911d6176777214add69d66af
 refs/heads/android12-gsi 0094beef9e19dfb673a94a6b94a125efb225214d
-refs/heads/android12-hostruntime-dev 034a7bb4e9d49d6fad6d324697643d37875b98e3
+refs/heads/android12-hostruntime-dev 5bdd58127ed2e8e88324394b56b61e37f515458b
 refs/heads/android12-mainline-adbd-release 94d8a3282755bb6e11649220b54e59758874bcb0
 refs/heads/android12-mainline-art-release ab0b8eab8ee4f89ae7aa9638b04aab4c96d5a4a5
 refs/heads/android12-mainline-captiveportallogin-release 9bcf68aaa7b694bad482cd59aafeec3e36c6e3b8
