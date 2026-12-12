@@ -11,3 +11,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+
+Added 2026-12-12: aosp_log.py STATE_JSON AOSP_REFS_JSON OUT — new commits (with changed files) on tracked
+branches whose SHA moved; fetch diffs with `+/<sha>%5E%21/?format=TEXT` (base64). aosp_refs.py now also tracks
+android<N>-qpr<M>-release. Android bulletin month pages live at /docs/security/bulletin/YYYY/YYYY-MM-01; also
+check /docs/security/bulletin/android-<N>-qpr<M> release notes (index: asb-overview).
