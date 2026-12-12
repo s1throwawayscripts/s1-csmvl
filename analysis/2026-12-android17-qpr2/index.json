@@ -1,0 +1,858 @@
+[
+ {
+  "cve": "CVE-2026-28592",
+  "bug": "316892499",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In checkGrantUriPermissionUnlocked of UriGrantsManagerService.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-28601",
+  "bug": "350456467",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In Notification, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-28646",
+  "bug": "485379824",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In setDeveloperVerificationResult of PackageInstallerService.java, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-28646__frameworks_base__685359a13e54.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "685359a13e5460b329219cd0b78821c7b06ef50e",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-55296",
+  "bug": "512105938",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In prepare_app_cache_dir of utils.cpp, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-55296__frameworks_native__40ed183743d6.diff",
+    "repo": "platform_frameworks_native",
+    "sha": "40ed183743d6c28720cc88dfc5ba56c87a62b88f",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58818",
+  "bug": "514734640",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58818__frameworks_base__373189efb49e.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "373189efb49e2234580bde97641ac185cd8edad3",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-58818__packages_apps_DocumentsUI__b1db564c5f25.diff",
+    "repo": "platform_packages_apps_DocumentsUI",
+    "sha": "b1db564c5f25a5819c82d2673a7ecfb449ba4e90",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-58818__packages_apps_DocumentsUI__6497c0effe24.diff",
+    "repo": "platform_packages_apps_DocumentsUI",
+    "sha": "6497c0effe24c131b7737dadf232ee71c2fe4def",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-58818__packages_apps_DocumentsUI__58a6e3ba6756.diff",
+    "repo": "platform_packages_apps_DocumentsUI",
+    "sha": "58a6e3ba6756990e219799c183d0b2c9f94ca6a0",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58819",
+  "bug": "513385276",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In call of ArchivesProvider.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58819__packages_apps_DocumentsUI__5cc028652cb6.diff",
+    "repo": "platform_packages_apps_DocumentsUI",
+    "sha": "5cc028652cb65bef3a7bfe11fdf19d066206abeb",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58858",
+  "bug": "512098964",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In sendInner of PendingIntentRecord.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58858__frameworks_base__7f305d351f45.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "7f305d351f451bcd8f28929ba914d980a2c53ca6",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58862",
+  "bug": "512105583",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confusable path traversal. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58862__frameworks_native__fbf94f0def40.diff",
+    "repo": "platform_frameworks_native",
+    "sha": "fbf94f0def40b80482f734955038cdd461ea3ca9",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58864",
+  "bug": "514734878",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a missing permission check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58864__packages_apps_DocumentsUI__27488cbf4697.diff",
+    "repo": "platform_packages_apps_DocumentsUI",
+    "sha": "27488cbf4697874fc447b2bd02ee6cea2962447f",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58887",
+  "bug": "525103278",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In DataLeakPrevention of DataLeakPrevention.java, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58887__frameworks_base__929ed9eec61d.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "929ed9eec61dd4b686ee59eaa85d1a7a186960dc",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58950",
+  "bug": "527036740",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a race condition. This could lead to local escalation of privilege with no additio",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58950__frameworks_base__4414dcf14fa7.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "4414dcf14fa7e35a4bdd5b0a33fe7420a8d4b235",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58999",
+  "bug": "512106288",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additi",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58999__frameworks_native__6f600c0b91b4.diff",
+    "repo": "platform_frameworks_native",
+    "sha": "6f600c0b91b4c42188a8db0e2777f344901d461b",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59026",
+  "bug": "471797571",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59026__frameworks_base__009ea68d1d53.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "009ea68d1d532147fcec26ce003a5301db87be4a",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59036",
+  "bug": "527035760",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In postNotification of ServiceRecord.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59036__frameworks_base__035183d3e554.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "035183d3e55470eb221a01bb0d5c89f32442fab6",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59038",
+  "bug": "522375801",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In setCompoundButtonChecked of RemoteViews.java, there is a possible permission bypass due to a logic error in the code. This could lead to local esca",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59038__frameworks_base__f441694be91e.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "f441694be91e3062cf4d974478c685b36c3e9d62",
+    "confidence": "medium-high"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59040",
+  "bug": "517378365",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple functions of RemoteViews.java, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59040__frameworks_base__50f6aac0f9ab.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "50f6aac0f9ab169c2113ca52bda8829d03e9a324",
+    "confidence": "low-medium"
+   },
+   {
+    "file": "diffs/CVE-2026-59040__frameworks_base__93cedf58c426.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "93cedf58c4261741172f22cb4068ab0312d287ad",
+    "confidence": "low-medium"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59041",
+  "bug": "514734599",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In setRequestedApplicationGrammaticalGender of GrammaticalInflectionService.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59041__frameworks_base__af576a35d7ad.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "af576a35d7ad5c0469f92e10d0e795424f8b0459",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-28598",
+  "bug": "296916212",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In UriGrantsManagerService, there is a possible permission bypass due to a logic error in the code. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-28610",
+  "bug": "306151601",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In Clipboard, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-28610__frameworks_base__def4416f1c9e.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "def4416f1c9e9cc903a381131b5e08b2c9f6d94f",
+    "confidence": "low"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59029",
+  "bug": "527036994",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In setTaskDescription of ActivityRecord.java, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59029__frameworks_base__0ea96c4bacda.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "0ea96c4bacda76f16530021cbbdb9b6cbf7a6ae2",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-45530",
+  "bug": "512102686",
+  "type": "EoP",
+  "sev": "Critical",
+  "desc": "In ParseManifest of apex_manifest.cpp, there is a possible permission bypass due to improper input validation. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-45530__system_apex__4789ee9353c6.diff",
+    "repo": "platform_system_apex",
+    "sha": "4789ee9353c66907edbc9c4c0f82fd31155513a8",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-28628",
+  "bug": "508699162",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In load_and_sync of gpt.rs, there is a possible permission bypass due to a logic error in the code. This could lead to physical escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-28629",
+  "bug": "421895838",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In BluetoothPairingReceiver of AndroidManifest.xml, there is a possible permission bypass due to a missing permission check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-28629__packages_apps_Settings__5ea27c354d0e.diff",
+    "repo": "platform_packages_apps_Settings",
+    "sha": "5ea27c354d0e03a38c83a5ad69ee8932f04b2f4a",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-49886",
+  "bug": "517379162",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a race condition. This could lead to physical escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-49886__frameworks_base__df421d51e635.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "df421d51e635ea46e9844c2e0e1a06f6095dfc5f",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-55259",
+  "bug": "517378352",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a logic error in the code. This could lead to physical escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-55259__frameworks_base__f1a38326f4ef.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "f1a38326f4efcbfbfaa3b6f2800493e9780878d0",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-55267",
+  "bug": "517377419",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple functions of PhoneInterfaceManager.java, there is a possible permission bypass due to a missing permission check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-55267__packages_services_Telephony__857804dabf50.diff",
+    "repo": "platform_packages_services_Telephony",
+    "sha": "857804dabf5056073b540361cb998307159d1aea",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-55291",
+  "bug": "515051819",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-55291__packages_modules_Wifi__7bcca26746bd.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "7bcca26746bd267e7661898710473dbe64c343d6",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-55293",
+  "bug": "515051667",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In onDataPathRequest of WifiAwareDataPathStateManager.java, there is a possible permission bypass due to a missing permission check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-55293__packages_modules_Wifi__9ce407f91b56.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "9ce407f91b56960012a3b1e9c84521f03f99bd78",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58849",
+  "bug": "515046829",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In addOrUpdatePasspointConfiguration of WifiServiceImpl.java, there is a possible permission bypass due to a missing permission check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58849__packages_modules_Wifi__635fd723d177.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "635fd723d177f5a489d3c0342fd57aaeb1fc8ce8",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58852",
+  "bug": "522375275",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In addOverlayWindowLocked of DreamOverlayService.java, there is a possible permission bypass due to a missing permission check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58852__frameworks_base__2703dd8fc499.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "2703dd8fc499b845fe9123f7c56648398f9b5671",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58861",
+  "bug": "515052058",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In acquireWifiLock of WifiServiceImpl.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58861__packages_modules_Wifi__a7a31e1e4813.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "a7a31e1e4813b09f64ab25eb41b97d766b97a63f",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58896",
+  "bug": "522373484",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58896__packages_modules_Bluetooth__6ef8b4bf6a79.diff",
+    "repo": "platform_packages_modules_Bluetooth",
+    "sha": "6ef8b4bf6a790cb41c59354c739ae36e8f2e36d4",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58897",
+  "bug": "514727240",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-58931",
+  "bug": "517377898",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In updateInternal of MmsProvider.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58931__packages_providers_TelephonyProvider__d1d31e7e5bcd.diff",
+    "repo": "platform_packages_providers_TelephonyProvider",
+    "sha": "d1d31e7e5bcde27d718809cbb223b6d2fd2efb5f",
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58932",
+  "bug": "515051305",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple functions of WifiServiceImpl.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58932__packages_modules_Wifi__9ea6555e4228.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "9ea6555e4228f9400d8748720ef9e0b8329dcc32",
+    "confidence": "low-medium"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58947",
+  "bug": "517377208",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In updateAdnRecordsInEfByIndex of IccPhoneBookInterfaceManager.java, there is a possible permission bypass due to improper input validation. This coul",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58947__frameworks_opt_telephony__32598ddb2261.diff",
+    "repo": "platform_frameworks_opt_telephony",
+    "sha": "32598ddb2261d68414794184075c73159323d50c",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58948",
+  "bug": "517377290",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In getAdnRecordsInEf of IccPhoneBookInterfaceManager.java, there is a possible permission bypass due to improper input validation. This could lead to",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58948__frameworks_opt_telephony__32598ddb2261.diff",
+    "repo": "platform_frameworks_opt_telephony",
+    "sha": "32598ddb2261d68414794184075c73159323d50c",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58967",
+  "bug": "508699691",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In load_and_verify_vbmeta of avb_slot_verify.c, there is a possible permission bypass due to a logic error in the code. This could lead to physical es",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58967__external_avb__3575ab656870.diff",
+    "repo": "platform_external_avb",
+    "sha": "3575ab656870378d73c6dc3044cfe5689f88c852",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58981",
+  "bug": "522372891",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a race condition. This could lead to remote escalation of privilege with no additi",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58981__packages_modules_Bluetooth__ad2646b170c6.diff",
+    "repo": "platform_packages_modules_Bluetooth",
+    "sha": "ad2646b170c630d6f85bd5b6a0011a422368e1cd",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58982",
+  "bug": "515391040",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a logic error in the code. This could lead to remote esc",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58982__packages_modules_IPsec__45859e70a7ca.diff",
+    "repo": "platform_packages_modules_IPsec",
+    "sha": "45859e70a7ca680760d7825f2fe81f0a8b69873b",
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58983",
+  "bug": "513385738",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a logic error in the code. This could lead to remote esc",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58983__packages_modules_IPsec__45859e70a7ca.diff",
+    "repo": "platform_packages_modules_IPsec",
+    "sha": "45859e70a7ca680760d7825f2fe81f0a8b69873b",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59025",
+  "bug": "517377555",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple functions of ConnectionServiceWrapper.java, there is a possible permission bypass due to a confused deputy. This could lead to local escal",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59025__packages_services_Telecomm__3da04e45e719.diff",
+    "repo": "platform_packages_services_Telecomm",
+    "sha": "3da04e45e719fb73a00f5fa2ea59aa11a95abf80",
+    "confidence": "medium"
+   },
+   {
+    "file": "diffs/CVE-2026-59025__packages_services_Telecomm__04ab101e64e1.diff",
+    "repo": "platform_packages_services_Telecomm",
+    "sha": "04ab101e64e1e55d5a45c552ec6c878832f8399d",
+    "confidence": "medium (REVERTED by b1397ae4)"
+   },
+   {
+    "file": "diffs/CVE-2026-59025__packages_services_Telecomm__b1397ae48702.diff",
+    "repo": "platform_packages_services_Telecomm",
+    "sha": "b1397ae48702d53a5fa9e380e3c507288db81260",
+    "confidence": "revert"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59030",
+  "bug": "522374816",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In multiple functions of HostEmulationManager.java, there is a possible permission bypass due to a race condition. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59030__packages_modules_Nfc__2b723c59ff0f.diff",
+    "repo": "platform_packages_modules_Nfc",
+    "sha": "2b723c59ff0f13c567659c26c97a42db1de929f2",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59037",
+  "bug": "517377236",
+  "type": "EoP",
+  "sev": "High",
+  "desc": "In onCallRedirectionComplete of CallsManager.java, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-28661",
+  "bug": "461499980",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In onTrackAdvFoundLost of ScanController.kt, there is a possible permission bypass due to a missing permission check. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-28661__packages_modules_Bluetooth__87eee57b5548.diff",
+    "repo": "platform_packages_modules_Bluetooth",
+    "sha": "87eee57b55481ca50d4f2506c3e8b757d6a9dedc",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-28661__packages_modules_Bluetooth__50e814b4148a.diff",
+    "repo": "platform_packages_modules_Bluetooth",
+    "sha": "50e814b4148aef78f9a3d851b0e2ac1f91ea2aa8",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-28661__packages_modules_Bluetooth__9146b03677a7.diff",
+    "repo": "platform_packages_modules_Bluetooth",
+    "sha": "9146b03677a75c26d57c0dad39be3e66b1ee199d",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-28670",
+  "bug": "471797085",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-28670__packages_apps_Settings__4ae90e066d90.diff",
+    "repo": "platform_packages_apps_Settings",
+    "sha": "4ae90e066d9076086f1dbd02684a418cdf53ec72",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-28670__packages_apps_Settings__fd7c3b5798b5.diff",
+    "repo": "platform_packages_apps_Settings",
+    "sha": "fd7c3b5798b56cffe94f72a99dee952da0d3983f",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-28670__packages_apps_Settings__0ca0778b8921.diff",
+    "repo": "platform_packages_apps_Settings",
+    "sha": "0ca0778b89215e64f8573cb0487efd0b702721cf",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58851",
+  "bug": "515051837",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In isTargetSdkLessThanROrPrivileged of WifiServiceImpl.java, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58851__packages_modules_Wifi__635fd723d177.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "635fd723d177f5a489d3c0342fd57aaeb1fc8ce8",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58855",
+  "bug": "517379177",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In getLaunchOptions of RemoteViews.java, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58855__frameworks_base__6c57d2f46fa0.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "6c57d2f46fa09e17cda414ae9c235e33f1aa0a24",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58991",
+  "bug": "517378056",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In deleteInternal of SmsProvider.java, there is a possible permission bypass due to a logic error in the code. This could lead to local information di",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58991__packages_providers_TelephonyProvider__8d3852d42d75.diff",
+    "repo": "platform_packages_providers_TelephonyProvider",
+    "sha": "8d3852d42d753cb7031ca45cd0777ab9340366e4",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58992",
+  "bug": "517378148",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In checkQueryPermission of TelephonyProvider.java, there is a possible permission bypass due to a missing permission check. This could lead to local i",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58992__packages_providers_TelephonyProvider__82b2c1fe62dc.diff",
+    "repo": "platform_packages_providers_TelephonyProvider",
+    "sha": "82b2c1fe62dc356ae42cd76aca7bc1bc85285183",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58996",
+  "bug": "517376825",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In multiple functions of SubscriptionManagerService.java, there is a possible permission bypass due to a missing permission check. This could lead to",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58996__frameworks_opt_telephony__47e084165a75.diff",
+    "repo": "platform_frameworks_opt_telephony",
+    "sha": "47e084165a7523707f24ead582444904863822bc",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59009",
+  "bug": "517377680",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In createCommonTriggers of MmsSmsDatabaseHelper.java, there is a possible permission bypass due to a logic error in the code. This could lead to local",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-59019",
+  "bug": "514741504",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additio",
+  "diffs": []
+ },
+ {
+  "cve": "CVE-2026-59035",
+  "bug": "517783644",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In PROCESS_CALLLOG_INFO of AndroidManifest.xml, there is a possible permission bypass due to a missing permission check. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59035__frameworks_base__160f091ba15e.diff",
+    "repo": "platform_frameworks_base",
+    "sha": "160f091ba15e1521d53c1a4bd8fb3237e43ee0d2",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-59035__packages_modules_Permission__2230da117fca.diff",
+    "repo": "platform_packages_modules_Permission",
+    "sha": "2230da117fca97cef6d4845c9fdc795e7986767e",
+    "confidence": "confirmed (Bug ID in commit)"
+   },
+   {
+    "file": "diffs/CVE-2026-59035__packages_services_Telecomm__b22faf7ea0c0.diff",
+    "repo": "platform_packages_services_Telecomm",
+    "sha": "b22faf7ea0c09df7f4096104e9288e9efc04b6b7",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-59060",
+  "bug": "555183907",
+  "type": "ID",
+  "sev": "High",
+  "desc": "In init of Session.kt, there is a possible permission bypass due to a logic error in the code. This could lead to physical information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-59060__packages_providers_MediaProvider__990b54ea400a.diff",
+    "repo": "platform_packages_providers_MediaProvider",
+    "sha": "990b54ea400abd32aa6db818765260b537ac6fba",
+    "confidence": "medium"
+   }
+  ]
+ },
+ {
+  "cve": "CVE-2026-58833",
+  "bug": "515047571",
+  "type": "DoS",
+  "sev": "High",
+  "desc": "In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "diffs": [
+   {
+    "file": "diffs/CVE-2026-58833__packages_modules_Wifi__c1e2c3447f3d.diff",
+    "repo": "platform_packages_modules_Wifi",
+    "sha": "c1e2c3447f3de1eda90609acb3cf997464da6667",
+    "confidence": "confirmed (Bug ID in commit)"
+   }
+  ]
+ }
+]
