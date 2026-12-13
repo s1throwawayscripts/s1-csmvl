@@ -11,3 +11,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+| android_bulletin.py BULLETIN_HTML OUT | Parse a downloaded ASB or Android release-notes page (2026+: /bulletin/YYYY/YYYY-MM-01, /bulletin/android-17-qpr2) into CVE rows + commit links | cursors.android_bulletin_month, android_release_notes_seen |
+| aosp_log.py OLD_STATE NEW_AOSP_JSON BULLETIN_JSON[,..] OUT | New commits on tracked branches whose SHA changed, with files + Bug: ids, pre-matched to bulletin CVEs | (uses aosp.<project>.tracked) |
+
+Notes: aosp_refs.py also tracks `android<N>-qpr<M>-release` heads for the newest N (added 2026-12-14).
+KEV, Apple and Gerrit are still done inline with curl. The ghsa_git.py blob fetch is sequential (~1s/file); 600 files ≈ 10 min.
