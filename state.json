@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-13T22:50:49Z",
+  "last_run_utc": "2026-12-14T03:55:43Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-13T22:50:49Z",
-    "github_advisories_updated": "2026-12-13T21:36:28+00:00",
+    "nvd_lastModified": "2026-12-14T03:55:43Z",
+    "github_advisories_updated": "2026-12-14T03:37:43+00:00",
     "osv_modified": {
       "Android": "2026-12-11T16:29:06.86330052Z",
       "Maven": "2026-12-13T22:26:17.406452742Z",
-      "npm": "2026-12-13T18:30:04.017640595Z",
+      "npm": "2026-12-14T03:30:04.906513841Z",
       "Pub": "2026-11-23T14:20:00Z",
       "SwiftURL": "2026-12-12T00:45:17.762007137Z"
     },
@@ -16,10 +16,10 @@
       "title": "iOS 27.2.1 and iPadOS 27.2.1",
       "url": "https://support.apple.com/en-us/149715",
       "date": "2026-11-09",
-      "note": "HomeView 27.3 (2026-12-10) still 'details coming soon' as of 2026-12-13T22:50:49Z; no new iOS/iPadOS release"
+      "note": "HomeView 27.3 (2026-12-10) still 'details coming soon' as of 2026-12-14T03:55:43Z; no new iOS/iPadOS release"
     },
-    "gerrit_merged_after": "2026-12-13T22:50:49Z",
-    "github_advisories_commit": "7ceb40af5661455caac4b50fb0f18094ba35cb76",
+    "gerrit_merged_after": "2026-12-14T03:55:43Z",
+    "github_advisories_commit": "0c2cbf06939f629aaf263e279ecfb4922193b594",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_seen": [
       "android-17-qpr2"
