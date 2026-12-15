@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-14T22:50:41Z",
+  "last_run_utc": "2026-12-15T03:50:54Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-14T22:50:41Z",
-    "github_advisories_updated": "2026-12-14T22:11:45+00:00",
+    "nvd_lastModified": "2026-12-15T03:50:54Z",
+    "github_advisories_updated": "2026-12-15T03:38:51+00:00",
     "osv_modified": {
       "Android": "2026-12-14T16:32:34.904166471Z",
       "Maven": "2026-12-13T22:26:17.406452742Z",
-      "npm": "2026-12-14T22:30:06.599511838Z",
+      "npm": "2026-12-15T01:30:04.840699847Z",
       "Pub": "2026-11-23T14:20:00Z",
       "SwiftURL": "2026-12-12T00:45:17.762007137Z"
     },
@@ -18,8 +18,8 @@
       "date": "2026-12-14",
       "also": "iOS 26.7.4 and iPadOS 26.7.4 https://support.apple.com/en-us/150142"
     },
-    "gerrit_merged_after": "2026-12-14T22:50:41Z",
-    "github_advisories_commit": "5c702c266cd462e361e580cc3d63944c9e371ce8",
+    "gerrit_merged_after": "2026-12-15T03:50:54Z",
+    "github_advisories_commit": "289a114347f9d0013c48fd1f6f7c7f93612dd680",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_seen": [
       "android-17-qpr2"
@@ -603,7 +603,8 @@
     "CVE-2026-112461": "2026-12-14",
     "CVE-2026-132314": "2026-12-14",
     "CVE-2026-86898": "2026-12-14",
-    "CVE-2026-112490": "2026-12-14"
+    "CVE-2026-112490": "2026-12-14",
+    "CVE-2026-141533": "2026-12-15"
   },
   "seen_retention_days": 90
 }
