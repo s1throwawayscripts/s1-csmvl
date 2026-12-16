@@ -23,7 +23,8 @@ for p in projects:
         maxv = max(map(rel, heads), default=0)
         tracked = [h for h in heads if h == "refs/heads/android-latest-release"
                    or re.fullmatch(r"refs/heads/android(\d+)-security-release", h) and rel(h) >= maxv - 3
-                   or h == f"refs/heads/android{maxv}-release"]
+                   or h == f"refs/heads/android{maxv}-release"
+                   or re.fullmatch(rf"refs/heads/android{maxv}-qpr\d+-release", h)]
         r["tracked"] = {h: refs[h] for h in sorted(tracked)}
         f = os.path.join(root, "state", "aosp_refs", p.replace("/", "__") + ".txt")
         prev = {}
