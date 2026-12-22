@@ -11,3 +11,7 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+
+Notes (2026-12-23 run): Android also publishes per-release "security release notes" (e.g. bulletin/android-17-qpr2),
+which NVD lists with google:android CPEs. Group NVD records by their source.android.com reference URL to spot them.
+The `android17-qpr2-release` branch is not tracked by aosp_refs.py yet (it only tracks android<N>-release).
