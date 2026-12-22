@@ -11,3 +11,9 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+
+Added 2026-12-22:
+| aosp_log.py STATE_JSON AOSP_REFS_JSON OUT | Gitiles +log old..new (name-status) for tracked branches whose SHA moved | aosp.<project>.tracked (update after triage) |
+aosp_refs.py now also tracks the latest `android<N>-qpr<M>-release` branch (baseline on first sight, history not triaged).
+Apple: parse support.apple.com/en-us/100100 table rows, then each advisory page (component / Impact / CVE blocks).
+Android 17 QPR bulletins live at source.android.com/docs/security/bulletin/android-<N>-qpr<M>; NVD references them.
