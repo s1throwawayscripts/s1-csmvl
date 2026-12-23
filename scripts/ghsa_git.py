@@ -28,6 +28,12 @@ rng = [f"{ccommit}..HEAD"] if in_hist else ["HEAD", f"--since={ctime}"]
 commits = git("rev-list", *rng).split()
 files = sorted({f for f in git("log", "--name-only", "--format=", *rng, "--", "advisories/github-reviewed/").splitlines() if f.endswith(".json")})
 keep, errs, scanned = [], [], 0
+# Batch-prefetch blobs (checkout of a blobless clone fetches missing objects in one request,
+# instead of one round trip per `git show`). Deleted/moved paths are skipped.
+present = set(git("ls-tree", "-r", "--name-only", "HEAD", "--", "advisories/github-reviewed/").splitlines()) if files else set()
+todo = [f for f in files if f in present]
+for i in range(0, len(todo), 500):
+    subprocess.run(["git", "-C", repo, "checkout", "-q", "HEAD", "--", *todo[i:i + 500]], capture_output=True)
 for f in files:
     try: d = json.loads(git("show", f"HEAD:{f}"))
     except subprocess.CalledProcessError: continue  # deleted/moved
