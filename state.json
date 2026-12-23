@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-23T08:50:47Z",
+  "last_run_utc": "2026-12-23T13:50:59Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-23T08:50:47Z",
+    "nvd_lastModified": "2026-12-23T13:50:59Z",
     "github_advisories_updated": "2026-12-23T06:39:19+00:00",
     "osv_modified": {
       "Android": "2026-12-22T17:40:42.196230364Z",
       "Maven": "2026-12-22T23:00:11.998386867Z",
-      "npm": "2026-12-23T05:45:07.038366599Z",
+      "npm": "2026-12-23T12:45:09.996093178Z",
       "Pub": "2026-11-23T14:20:00Z",
       "SwiftURL": "2026-12-15T19:30:06.341342768Z"
     },
@@ -16,9 +16,9 @@
       "title": "iOS 27.3.1 and iPadOS 27.3.1",
       "url": "https://support.apple.com/en-us/150281",
       "date": "2026-12-21",
-      "also": "iPadOS 26.7.5 https://support.apple.com/en-us/150282; iOS 18.7.13 and iPadOS 18.7.13 https://support.apple.com/en-us/150283"
+      "also": "iPadOS 26.7.5 https://support.apple.com/en-us/150282; iOS 18.7.13 and iPadOS 18.7.13 https://support.apple.com/en-us/150283; iPadOS 17.7.12 https://support.apple.com/en-us/150284"
     },
-    "gerrit_merged_after": "2026-12-23T08:50:47Z",
+    "gerrit_merged_after": "2026-12-23T13:50:59Z",
     "github_advisories_commit": "c0fde03e10a0a8cb197cf45a82916b37e11e908e",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_seen": [
