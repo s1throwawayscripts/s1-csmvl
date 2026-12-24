@@ -27,6 +27,13 @@ if ccommit:
 rng = [f"{ccommit}..HEAD"] if in_hist else ["HEAD", f"--since={ctime}"]
 commits = git("rev-list", *rng).split()
 files = sorted({f for f in git("log", "--name-only", "--format=", *rng, "--", "advisories/github-reviewed/").splitlines() if f.endswith(".json")})
+# Prefetch all needed blobs in one batch (lazy per-blob fetches of a blobless clone are slow).
+_present = git("ls-tree", "HEAD", "--", *files).splitlines() if files else []
+_oids = [l.split()[2] for l in _present if len(l.split()) >= 3]
+for i in range(0, len(_oids), 2000):
+    subprocess.run(["git", "-C", repo, "-c", "fetch.negotiationAlgorithm=noop", "fetch", "-q", "origin", "--no-tags",
+                    "--no-write-fetch-head", "--recurse-submodules=no", "--filter=blob:none", "--stdin"],
+                   input="\n".join(_oids[i:i + 2000]) + "\n", text=True, capture_output=True)
 keep, errs, scanned = [], [], 0
 for f in files:
     try: d = json.loads(git("show", f"HEAD:{f}"))

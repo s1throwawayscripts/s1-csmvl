@@ -9,5 +9,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 | aosp_refs.py REPO_ROOT OUT | Gitiles heads/tags snapshot of watchlist AOSP projects → state/aosp_refs/, diff vs previous | aosp.<project>.tracked |
 | mobile_filter.py | Shared mobile relevance filter (package prefixes + text) used by osv_fetch and ghsa_git | — |
 
+aosp_log.py STATE_JSON AOSP_REFS_JSON OUT: new commits on tracked branches whose SHA moved (Gitiles +log old..new).
+ghsa_git.py prefetches blobs in one batch (lazy per-blob fetch was too slow for 1000+ files).
+Android bulletins: monthly at /docs/security/bulletin/YYYY/YYYY-MM-01; release bulletins at /bulletin/android-<ver>-qpr<N> (not linked from the index; probe when a new qpr branch appears).
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
