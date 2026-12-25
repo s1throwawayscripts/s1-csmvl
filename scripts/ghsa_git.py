@@ -28,6 +28,14 @@ rng = [f"{ccommit}..HEAD"] if in_hist else ["HEAD", f"--since={ctime}"]
 commits = git("rev-list", *rng).split()
 files = sorted({f for f in git("log", "--name-only", "--format=", *rng, "--", "advisories/github-reviewed/").splitlines() if f.endswith(".json")})
 keep, errs, scanned = [], [], 0
+# Prefetch all needed blobs in one request (a blobless clone otherwise fetches each file separately: very slow).
+oids = []
+for i in range(0, len(files), 500):
+    oids += [l.split()[2] for l in git("ls-tree", "HEAD", "--", *files[i:i + 500]).splitlines() if l.split()[1] == "blob"]
+if oids:
+    subprocess.run(["git", "-C", repo, "-c", "fetch.negotiationAlgorithm=noop", "fetch", "-q", "origin", "--no-tags",
+                    "--no-write-fetch-head", "--recurse-submodules=no", "--filter=blob:none", "--stdin"],
+                   input="\n".join(oids) + "\n", text=True, capture_output=True)
 for f in files:
     try: d = json.loads(git("show", f"HEAD:{f}"))
     except subprocess.CalledProcessError: continue  # deleted/moved
