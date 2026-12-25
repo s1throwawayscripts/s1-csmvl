@@ -4,10 +4,11 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 | Script | Source | Cursor in state.json |
 |---|---|---|
 | nvd_fetch.py START END OUT | NVD 2.0, lastModified window, mobile CPE/keyword filter | cursors.nvd_lastModified |
-| ghsa_git.py WORKDIR CURSOR_TIME OUT [CURSOR_COMMIT] | GitHub reviewed advisories via git clone of github/advisory-database (the REST API is blocked here) | cursors.github_advisories_commit / _updated (set to output head / head_time) |
+| ghsa_git.py WORKDIR CURSOR_TIME OUT [CURSOR_COMMIT] | GitHub reviewed advisories via git clone of github/advisory-database (the REST API is blocked here); batch-prefetches changed blobs (~20 s for 1k files) | cursors.github_advisories_commit / _updated (set to output head / head_time) |
 | osv_fetch.py ECO CURSOR OUT [--new-only] | OSV modified_id.csv delta for Android (use --new-only), Maven, npm, Pub, SwiftURL | cursors.osv_modified[ECO] (set to output newest) |
 | aosp_refs.py REPO_ROOT OUT | Gitiles heads/tags snapshot of watchlist AOSP projects → state/aosp_refs/, diff vs previous | aosp.<project>.tracked |
 | mobile_filter.py | Shared mobile relevance filter (package prefixes + text) used by osv_fetch and ghsa_git | — |
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
+Android bulletin monthly pages now live at /docs/security/bulletin/YYYY/YYYY-MM-01; also check /docs/security/bulletin/android-<N>-qpr<M> release notes (Q2/Q4).

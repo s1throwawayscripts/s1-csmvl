@@ -27,6 +27,9 @@ if ccommit:
 rng = [f"{ccommit}..HEAD"] if in_hist else ["HEAD", f"--since={ctime}"]
 commits = git("rev-list", *rng).split()
 files = sorted({f for f in git("log", "--name-only", "--format=", *rng, "--", "advisories/github-reviewed/").splitlines() if f.endswith(".json")})
+# Batch-prefetch blobs (partial clone fetches one blob per `git show` otherwise; very slow).
+for i in range(0, len(files), 400):
+    subprocess.run(["git", "-C", repo, "checkout", "-q", "HEAD", "--", *files[i:i + 400]], capture_output=True)
 keep, errs, scanned = [], [], 0
 for f in files:
     try: d = json.loads(git("show", f"HEAD:{f}"))
