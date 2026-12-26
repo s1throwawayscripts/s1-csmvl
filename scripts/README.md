@@ -12,5 +12,5 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). For tracked AOSP
 branches whose SHA changed, fetch `+log/<old>..<new>?format=JSON` and triage.
 
-Also check each run (inline): Android release-specific security notes (source.android.com/docs/security/bulletin/android-NN-qprX,
+Also check each run (inline). Bulletin URLs are year-scoped: bulletin/YYYY/YYYY-MM-01 and bulletin/pixel/YYYY/YYYY-MM-01 (the undated form 404s). Android release-specific security notes (source.android.com/docs/security/bulletin/android-NN-qprX,
 first seen 2026-12 for android-17-qpr2) and the Pixel bulletin; cursors android_release_notes_seen / pixel_bulletin_month.
