@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-12-26T17:50:57Z",
+  "last_run_utc": "2026-12-26T22:51:10Z",
   "cursors": {
-    "nvd_lastModified": "2026-12-26T17:50:57Z",
-    "github_advisories_updated": "2026-12-26T15:36:48+00:00",
+    "nvd_lastModified": "2026-12-26T22:51:10Z",
+    "github_advisories_updated": "2026-12-26T21:37:08+00:00",
     "osv_modified": {
       "Android": "2026-12-25T16:37:44.696263484Z",
       "Maven": "2026-12-23T22:26:15.334837642Z",
-      "npm": "2026-12-26T17:30:02.545255665Z",
+      "npm": "2026-12-26T19:30:04.924149898Z",
       "Pub": "2026-11-23T14:20:00Z",
       "SwiftURL": "2026-12-15T19:30:06.341342768Z"
     },
@@ -17,8 +17,8 @@
       "url": "https://support.apple.com/en-us/150281",
       "date": "2026-12-21"
     },
-    "gerrit_merged_after": "2026-12-26T17:50:57Z",
-    "github_advisories_commit": "30728bcc14ec0571f966e16147ce4a54bfb50b54",
+    "gerrit_merged_after": "2026-12-26T22:51:10Z",
+    "github_advisories_commit": "6802471a8fbf6d263a4033be1fca9739361f8fdf",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_seen": [
       "android-17-qpr2"
