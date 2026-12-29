@@ -31,7 +31,8 @@
         "refs/heads/android15-security-release": "f2866438192206ffaca291c04f678c3447cf7b19",
         "refs/heads/android16-security-release": "816caea6caff8c5383bd3d3b868623bbc53f02f2",
         "refs/heads/android17-release": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
-        "refs/heads/android17-security-release": "e76635fd8ff489fc03e7412398fa5a43cb1371ae"
+        "refs/heads/android17-security-release": "e76635fd8ff489fc03e7412398fa5a43cb1371ae",
+        "refs/heads/android17-qpr2-release": "008444ab4b0b846a884dcbe6de97d8d5cd4e7451"
       },
       "refs_snapshot": "state/aosp_refs/platform__frameworks__base.txt"
     },
@@ -41,7 +42,8 @@
         "refs/heads/android15-security-release": "358348e6120d5b530dcefabb40ac880f85ad837e",
         "refs/heads/android16-security-release": "c4cf588fcf313a8f844c618934de72d5af82f2b8",
         "refs/heads/android17-release": "ae266dcb706d083868578cfedce381ef44488a07",
-        "refs/heads/android17-security-release": "62616f95a24bc43da94550e49c29d41a837189c4"
+        "refs/heads/android17-security-release": "62616f95a24bc43da94550e49c29d41a837189c4",
+        "refs/heads/android17-qpr2-release": "593e3052380a5890d9c5fcefcda1e7275f6a2c01"
       },
       "refs_snapshot": "state/aosp_refs/platform__frameworks__native.txt"
     },
@@ -51,7 +53,8 @@
         "refs/heads/android15-security-release": "a0fef952365d213bb4ddca3f02affc64dabfa87c",
         "refs/heads/android16-security-release": "adbd2ce01571f5ea435b6d12a0017b0562a51655",
         "refs/heads/android17-release": "c77db469de80f86660bc053bec4dee0c5d4b947c",
-        "refs/heads/android17-security-release": "f8d5c2889871aea741c5c265b90d215136374896"
+        "refs/heads/android17-security-release": "f8d5c2889871aea741c5c265b90d215136374896",
+        "refs/heads/android17-qpr2-release": "7b79fed755a8431b61c86e899833e188a9999aba"
       },
       "refs_snapshot": "state/aosp_refs/platform__packages__modules__Bluetooth.txt"
     },
@@ -61,7 +64,8 @@
         "refs/heads/android15-security-release": "b650cb82e1315fcb883d43ced858cb5a687c4cdf",
         "refs/heads/android16-security-release": "31e3e10b1c2dc0c7f2956dffc2e210d1498da3de",
         "refs/heads/android17-release": "1093eca7407576c72e51b1a88550ee0667a6e5dc",
-        "refs/heads/android17-security-release": "c8e18fed604a52e41277a3a7726ef96a9ffab478"
+        "refs/heads/android17-security-release": "c8e18fed604a52e41277a3a7726ef96a9ffab478",
+        "refs/heads/android17-qpr2-release": "9fcbe4397cca9a9c4f70ed61390ccbdbb79e733f"
       },
       "refs_snapshot": "state/aosp_refs/platform__packages__modules__Permission.txt"
     },
@@ -71,7 +75,8 @@
         "refs/heads/android15-security-release": "054a82531e030d2c098de6ce5fdb1a5a9813a590",
         "refs/heads/android16-security-release": "5363c8ace7391509a52b934367b2debfa4ba712e",
         "refs/heads/android17-release": "773ea53100eeb1e97c223826ca59054a58cd74ff",
-        "refs/heads/android17-security-release": "d888b6d694fe22cc31ef7462d14bf89c5b56fc5e"
+        "refs/heads/android17-security-release": "d888b6d694fe22cc31ef7462d14bf89c5b56fc5e",
+        "refs/heads/android17-qpr2-release": "09e526d23570781660a430bcde6ddabb11c8eb5f"
       },
       "refs_snapshot": "state/aosp_refs/platform__packages__providers__MediaProvider.txt"
     },
@@ -81,7 +86,8 @@
         "refs/heads/android15-security-release": "4a032c8eadc6fbded618ecaec3fa567be0b67e8d",
         "refs/heads/android16-security-release": "68be0c2c0006a0740d0b1809abe4717308f90d15",
         "refs/heads/android17-release": "545d2487e38192a2ce25040897ced877cf6b4f53",
-        "refs/heads/android17-security-release": "2de25eeaec5500f0bfbc5d1ae320ca8c702e39f6"
+        "refs/heads/android17-security-release": "2de25eeaec5500f0bfbc5d1ae320ca8c702e39f6",
+        "refs/heads/android17-qpr2-release": "f27a8b52f9bf2b6c185c244ea0d7373df6ecfd8a"
       },
       "refs_snapshot": "state/aosp_refs/platform__system__core.txt"
     },
@@ -91,7 +97,8 @@
         "refs/heads/android15-security-release": "3ed1984aeb969c7b5d10b6d027ed523056c1fc77",
         "refs/heads/android16-security-release": "43c4597fe1891e8094da3ef441cee641aca14181",
         "refs/heads/android17-release": "213829fb67f5e070029e0513a088f31bc8f5c1ed",
-        "refs/heads/android17-security-release": "84216a82fba44a9515dc94ffa1f4b525a44fe45b"
+        "refs/heads/android17-security-release": "84216a82fba44a9515dc94ffa1f4b525a44fe45b",
+        "refs/heads/android17-qpr2-release": "b4105a769c098f3a9e80f4f97487cde1118c9ffd"
       },
       "refs_snapshot": "state/aosp_refs/platform__packages__apps__Settings.txt"
     }

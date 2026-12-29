@@ -11,7 +11,7 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 | mobile_filter.py | Shared mobile relevance filter (package prefixes + text) used by osv_fetch and ghsa_git | — |
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). Diffs for triage: `+/<sha>%5E%21/?format=TEXT` (base64).
-New release branches (e.g. android17-qpr2-release) are added to `tracked` as a baseline without triaging history.
+New release branches (e.g. android17-qpr2-release) are added to `tracked` as a baseline without triaging history (aosp_refs.py now tracks android<latest>-qpr*-release itself). When writing state, merge `tracked` dicts; never replace them wholesale.
 
 **State lineage:** each scheduled run gets a fresh `claude/admiring-lamport-*` branch cut from an old commit, so the
 checked-out state.json can be weeks stale. At the start of a run, `git fetch origin` and fast-forward/merge from the
