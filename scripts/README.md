@@ -12,3 +12,8 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 
 Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). Diffs for triage: `+/<sha>%5E%21/?format=TEXT` (base64).
 New release branches (e.g. android17-qpr2-release) are added to `tracked` as a baseline without triaging history.
+
+**State lineage:** each scheduled run gets a fresh `claude/admiring-lamport-*` branch cut from an old commit, so the
+checked-out state.json can be weeks stale. At the start of a run, `git fetch origin` and fast-forward/merge from the
+remote branch with the newest `watch:` commit (`git for-each-ref --sort=-committerdate refs/remotes`) before
+reading cursors, otherwise the run re-backfills and re-reports old findings.
