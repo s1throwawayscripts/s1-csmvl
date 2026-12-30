@@ -10,7 +10,7 @@ Run all with `python3 -I`. Work files go in a scratch dir, not the repo.
 | aosp_log.py STATE_JSON AOSP_REFS_JSON OUT_JSON | Gitiles +log old..new (with name-status) for every tracked branch whose SHA changed; run after aosp_refs.py, before updating state | — |
 | mobile_filter.py | Shared mobile relevance filter (package prefixes + text) used by osv_fetch and ghsa_git | — |
 
-Not scripted yet: Android bulletin, Apple releases, KEV, Gerrit (done inline with curl). Diffs for triage: `+/<sha>%5E%21/?format=TEXT` (base64).
+Not scripted yet: Android bulletin (URL form: bulletin/YYYY/YYYY-MM-01; the index page has no month links), Apple releases (support.apple.com/en-us/100100), KEV, Gerrit (done inline with curl). Diffs for triage: `+/<sha>%5E%21/?format=TEXT` (base64).
 New release branches (e.g. android17-qpr2-release) are added to `tracked` as a baseline without triaging history (aosp_refs.py now tracks android<latest>-qpr*-release itself). When writing state, merge `tracked` dicts; never replace them wholesale.
 
 **State lineage:** each scheduled run gets a fresh `claude/admiring-lamport-*` branch cut from an old commit, so the
