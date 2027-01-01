@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2027-01-01T08:51:15Z",
+  "last_run_utc": "2027-01-01T13:51:09Z",
   "cursors": {
-    "nvd_lastModified": "2027-01-01T08:51:15Z",
-    "github_advisories_updated": "2027-01-01T06:39:14+00:00",
+    "nvd_lastModified": "2027-01-01T13:51:09Z",
+    "github_advisories_updated": "2027-01-01T12:35:03+00:00",
     "osv_modified": {
       "Android": "2026-12-31T16:17:04.622931692Z",
       "Maven": "2026-12-31T00:40:38.791568483Z",
@@ -17,8 +17,8 @@
       "url": "https://support.apple.com/en-us/150281",
       "date": "2026-12-21"
     },
-    "gerrit_merged_after": "2027-01-01T08:51:15Z",
-    "github_advisories_commit": "ae59922e19f486f24d5519ce4e0086caf5c2f7fd",
+    "gerrit_merged_after": "2027-01-01T13:51:09Z",
+    "github_advisories_commit": "4b2b6844ecaacf76b7c8fd14c7a8ac55155e7b1e",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_bulletin_url_pattern": "https://source.android.com/docs/security/bulletin/{YYYY}/{YYYY}-{MM}-01",
     "android_release_notes_seen": [
