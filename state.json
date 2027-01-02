@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2027-01-02T07:24:02Z",
+  "last_run_utc": "2027-01-02T08:51:08Z",
   "cursors": {
-    "nvd_lastModified": "2027-01-02T07:24:02Z",
+    "nvd_lastModified": "2027-01-02T08:51:08Z",
     "github_advisories_updated": "2027-01-02T03:36:26+00:00",
     "osv_modified": {
       "Android": "2027-01-01T16:06:52.75856029Z",
@@ -18,7 +18,7 @@
       "date": "2026-12-21",
       "also": "iPadOS 26.7.5 https://support.apple.com/en-us/150282; iOS 18.7.13 and iPadOS 18.7.13 https://support.apple.com/en-us/150283; iPadOS 17.7.12 https://support.apple.com/en-us/150284"
     },
-    "gerrit_merged_after": "2027-01-02T07:24:02Z",
+    "gerrit_merged_after": "2027-01-02T08:51:08Z",
     "github_advisories_commit": "fcaf08115004d1782908dbe4168278a7b4fbbbc2",
     "github_advisories_source": "git: github/advisory-database (api.github.com/advisories is blocked in this environment)",
     "android_release_notes_seen": [
